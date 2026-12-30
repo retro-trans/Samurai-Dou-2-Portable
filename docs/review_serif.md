@@ -1,0 +1,9 @@
+# Resource 1655
+
+Read 1298 of 1298 nonempty text operands in sequence. Sixteen slices of 80 and a last slice of 18. The corresponding original offsets in 1655.en.json are in source order. This is the long-form dialogue resource, including many exchanges also found in the shorter CTX scenes. Each offset has its own translation. No trailing line feeds in this source. No in-game review claimed.
+
+Accuracy review preserved alternate replies, Danpachi's backwards reading of the pictures, Muto's conflicting duties, the five hundred ryo bribe and the thousand mon lesson fee. The undercover merchant and the doctor both speak in full in their explanations. Roster names follow the supplied UI, including Yasuno and Goshiro. Confirm the readings of Nitta, Zenjiro Otaka, Kakubei and the rendering of Kuroha's Mikawa title when compared with the credits. For Kyojiro Kagenuma see [Acquire's character notes](https://www.acquire.co.jp/wots2/story/e_people01.html).
+
+Editorial review kept the gang's stutters, stylized cries and silences, Nakamura's familiarity with Goshiro, and Kasumi's shift to formal speech. The child's letter at 46620 deliberately uses lower case and imperfect spelling. The death poem at 90514 uses loose verse. Rechecked 28506 and 28834 to avoid implying an unlimited stay during a timed audience. Proofreading removed a stray space at 88616 and checked all offset keys and nonempty values.
+
+The vertical opening at 80 needs a dedicated layout check. Other narration candidates include 35081, 35509, 45271, 45586, 91104, 91277, 91620, 130043, 130390, 156241, 158136, 159210, 163522, 163950 and 167229. Unclear which are live, horizontal or vertical. Parenthetical stage labels at 31704, 31787 and others, the WAVE diagnostic at 70112 and mixed laughter were preserved as localized text rather than discarded. Renderer, width and hardware verification remain separate.

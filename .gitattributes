@@ -1,0 +1,5 @@
+* text=auto
+LICENSE-TEXT.txt -text
+LICENSE-TOOLS.md -text
+*.py text eol=lf
+*.json text eol=lf

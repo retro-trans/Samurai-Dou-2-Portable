@@ -1,0 +1,498 @@
+{
+  "items": {
+    "0": {
+      "name": "Dummy",
+      "desc": "Dummy",
+      "msg": "No effect."
+    },
+    "1": {
+      "name": "Rice Ball",
+      "desc": "Fresh rice in nori. A surprise inside!\nRestores 200 HP.",
+      "msg": "You recovered 200 HP."
+    },
+    "2": {
+      "name": "Dried Fish",
+      "desc": "Local fish sun-dried in brine and sake.\nKeeps well. Restores 400 HP.",
+      "msg": "You recovered 400 HP."
+    },
+    "3": {
+      "name": "Daikon",
+      "desc": "Ugly root. Easy on the stomach.\nAids digestion and restores 600 HP.",
+      "msg": "You recovered 600 HP."
+    },
+    "4": {
+      "name": "Chick Uiro",
+      "desc": "A rich medicinal cake shaped like a chick.\nFully restores health.",
+      "msg": "Your health is fully restored."
+    },
+    "5": {
+      "name": "Rice Ball",
+      "desc": "Rice in nori. A surprise inside!\nLooks tasty...",
+      "msg": "It was rotten!\nYou lost 150 HP!"
+    },
+    "6": {
+      "name": "Korean Ginseng",
+      "desc": "A rare herbal tonic from Korea.\nRestores 1 stamina.",
+      "msg": "You regained 1 stamina."
+    },
+    "7": {
+      "name": "Reviving Tonic",
+      "desc": "Bitter juice pressed from roots and bark.\nRestores 2 stamina.",
+      "msg": "You regained 2 stamina."
+    },
+    "8": {
+      "name": "Herb Mix",
+      "desc": "Ten dried herbs ground and mixed.\nIs it good for you? Who knows?",
+      "msg": "You lost 1 stamina!"
+    },
+    "9": {
+      "name": "Sake",
+      "desc": "Amahara's famous yet unpopular brew.\nRestores 2 stamina， but...",
+      "msg": "You regained 2 stamina\nbut lost 150 HP!"
+    },
+    "10": {
+      "name": "Unused",
+      "desc": "Unused",
+      "msg": "No effect."
+    },
+    "11": {
+      "name": "Sword Powder",
+      "desc": "Fine stone dust that removes blade oil.\nSword attack bonus +5.",
+      "msg": "Sword attack bonus rose by 5."
+    },
+    "12": {
+      "name": "Charm",
+      "desc": "Rare charm for a sword before battle.\nSword defense bonus +5.",
+      "msg": "Sword defense bonus rose by 5."
+    },
+    "13": {
+      "name": "Move Manual",
+      "desc": "A sword master's guide for his students.\nLearn a sword move.",
+      "msg": "You learned a move!"
+    },
+    "14": {
+      "name": "Master Scroll",
+      "desc": "Said to be an old wandering master's work.\nLearn a powerful sword move.",
+      "msg": "You learned a move!"
+    },
+    "15": {
+      "name": "Secret Scroll",
+      "desc": "Forbidden lore passed to one heir only.\nLearn a sword's hidden art.",
+      "msg": "You learned a move!"
+    },
+    "16": {
+      "name": "Prayer Beads",
+      "desc": "108 crystal beads to purge worldly desires.\nMax health +100.",
+      "msg": "Max health rose by 100."
+    },
+    "17": {
+      "name": "Talisman",
+      "desc": "Wooden prayer to the gods for victory.\nMax health +300.",
+      "msg": "Max health rose by 300."
+    },
+    "18": {
+      "name": "Magatama",
+      "desc": "Ancient Japanese stone that wards off evil.\nBrims with life. Max health +500.",
+      "msg": "Max health rose by 500."
+    },
+    "19": {
+      "name": "Herbal Powder",
+      "desc": "A Western doctor's elixir of eternal youth.\nMax stamina +1.",
+      "msg": "Max stamina rose by 1."
+    },
+    "20": {
+      "name": "Sword Oil",
+      "desc": "Apply to the blade to prevent rust.\nBoosts attack until time advances.",
+      "msg": "Attack increased."
+    },
+    "21": {
+      "name": "Decoy Doll",
+      "desc": "A doll to bear misfortune in your stead.\nBoosts defense until time advances.",
+      "msg": "Defense increased."
+    },
+    "22": {
+      "name": "Asura Mushroom",
+      "desc": "Mutant toadstool prized by great warriors.\nAttack and defense up until time advances.",
+      "msg": "Power surges through you!\nAttack and defense increased.",
+      "alt": "Mutant toadstool prized by\ngreat warriors.\nAttack and defense up until time advances."
+    },
+    "23": {
+      "name": "Bundle",
+      "desc": "A cloth-wrapped parcel.\nWhat's inside is anyone's guess.",
+      "msg": "No effect."
+    },
+    "24": {
+      "name": "Bundle",
+      "desc": "A cloth-wrapped parcel.\nFeels like a wooden box.",
+      "msg": "No effect."
+    },
+    "25": {
+      "name": "Hairpin",
+      "desc": "A woman's finely carved ivory hairpin.\nThe precious one I've been looking for.",
+      "msg": "No effect."
+    },
+    "26": {
+      "name": "Kitten",
+      "desc": "A sweet calico kitten， three months old.\nDark brown eyes. Loves shredded squid.",
+      "msg": "No effect."
+    },
+    "27": {
+      "name": "Secret Letter",
+      "desc": "A letter of great importance.\nI'm dying to peek， but I'll resist.",
+      "msg": "No effect."
+    },
+    "28": {
+      "name": "Baby",
+      "desc": "Fast asleep. What a sweet face!\nI must hurry back to the parents...",
+      "msg": "No effect."
+    },
+    "29": {
+      "name": "Cash Box",
+      "desc": "Heavy pine strongbox for carrying money.\nTry as I might， the lock won't budge.",
+      "msg": "No effect."
+    },
+    "30": {
+      "name": "100 Ryo Chest",
+      "desc": "Pay for killing the magistrate and my silence.\nBest save it. It won't open anyway...",
+      "msg": "No effect."
+    },
+    "31": {
+      "name": "Letter",
+      "desc": "A letter from Sayo.\nShe says she's going to see Beniya...",
+      "msg": "No effect."
+    },
+    "32": {
+      "name": "Small Bottle",
+      "desc": "Kasumi returned this bottle of Soma.\nObviously， don't drink it!",
+      "msg": "No effect."
+    },
+    "33": {
+      "name": "Fox Mask",
+      "desc": "A classic accessory loved for generations.\nA familiar sight at festivals.",
+      "msg": "No effect."
+    },
+    "34": {
+      "name": "Tengu Mask",
+      "desc": "The face of a hidden mountain spirit.\nGives you divine powers... or so it feels.",
+      "msg": "No effect."
+    },
+    "35": {
+      "name": "Hannya Mask",
+      "desc": "An unlucky carver's only masterpiece.\nThey say he modeled it on his wife.",
+      "msg": "No effect."
+    },
+    "36": {
+      "name": "Noh Mask",
+      "desc": "A theater mask. Amahara has seen a rash\nof murders by a samurai wearing one.",
+      "msg": "No effect."
+    },
+    "37": {
+      "name": "Carnival Mask",
+      "desc": "An ornate mask with great plumes.\nA minor craze among Western nobles.",
+      "msg": "No effect."
+    },
+    "38": {
+      "name": "Antique Glasses",
+      "desc": "Smart and elegant. Maybe now I can\neven do my multiplication tables.",
+      "msg": "No effect."
+    },
+    "39": {
+      "name": "Biwa",
+      "desc": "Wooden court lute from the Nara era.\nEven the six-string samurai quails.",
+      "msg": "No effect."
+    },
+    "40": {
+      "name": "Paper Umbrella",
+      "desc": "Amahara master Tokujiro's new summer hue.\nYou'll be praying for rain.",
+      "msg": "No effect."
+    },
+    "41": {
+      "name": "Island Souvenir",
+      "desc": "This deadpan bird， age three， hides its pain.\nIt longs for peace in Amahara.",
+      "msg": "No effect."
+    },
+    "42": {
+      "name": "War Pauldron",
+      "desc": "Hard times cost a general his armor，\npiece by piece. This was the last.",
+      "msg": "No effect."
+    },
+    "43": {
+      "name": "Shuriken",
+      "desc": "A massive star built for sheer destruction.\nNo one's managed to wield it yet.",
+      "msg": "No effect."
+    },
+    "44": {
+      "name": "Spirit Tablet",
+      "desc": "Pray for the dead. Weak heart?\nAsk your doctor before wearing this.",
+      "msg": "No effect."
+    },
+    "45": {
+      "name": "Flower Pin",
+      "desc": "A handmade faux lily from Amahara.\nA samurai must look presentable.",
+      "msg": "No effect."
+    },
+    "46": {
+      "name": "Monkey",
+      "desc": "Bright， friendly Sakujiro delights the kids.\nHis daily ritual? Clawing at your hair.",
+      "msg": "No effect."
+    },
+    "47": {
+      "name": "White Eagle",
+      "desc": "Such a noble air. Perch it on your head\nand you might feel important too.",
+      "msg": "No effect."
+    },
+    "48": {
+      "name": "Odd Headband",
+      "desc": "Eerie candles flicker. Put it on， grab a\nsix-inch nail and meet at the shrine!",
+      "msg": "No effect."
+    },
+    "49": {
+      "name": "One-Eye Patch",
+      "desc": "Old man next door says a warlord wore it.\nSo much for depth perception.",
+      "msg": "No effect."
+    },
+    "50": {
+      "name": "Pirate Hat",
+      "desc": "Washed up in Amahara. Smells of the sea.\nHelmsmanship +5.",
+      "msg": "No effect."
+    },
+    "51": {
+      "name": "Wild Harukaze",
+      "desc": "Egoless bliss for masters who know pain.\nBest stay out of shops in this.",
+      "msg": "No effect."
+    },
+    "52": {
+      "name": "Afro",
+      "desc": "After winning by a hair， the foreign samurai\nvanished， leaving a black clump...",
+      "msg": "No effect."
+    },
+    "53": {
+      "name": "Stylish Glasses",
+      "desc": "This year's craze. Even that star wears them.\nSummer wouldn't be summer without them.",
+      "msg": "No effect."
+    },
+    "54": {
+      "name": "Gas Mask",
+      "desc": "Keeps every poison out of your lungs.\nLet's hope you never need it.",
+      "msg": "No effect."
+    },
+    "55": {
+      "name": "Disguise Kit",
+      "desc": "Become someone else in body and soul.\nAll the rage in Kansai.",
+      "msg": "No effect."
+    },
+    "56": {
+      "name": "Modern Weapon",
+      "desc": "An electric marvel of Edo ingenuity.\nA samurai refrains from firing it.",
+      "msg": "No effect."
+    },
+    "57": {
+      "name": "Medicine Bottle",
+      "desc": "Tucked away on Dr. Genan's medicine shelf.\nSeems you're meant to drink it， but...",
+      "msg": "No effect."
+    },
+    "58": {
+      "name": "Ominous Mask",
+      "desc": "Ill luck! Put it on and the bloodlust stirs.\nSave it for just the right moment.",
+      "msg": "No effect."
+    },
+    "59": {
+      "name": "Cat Ears",
+      "desc": "For those who'd be cats in body and soul.\nLook sweet， then scratch!",
+      "msg": "No effect."
+    },
+    "60": {
+      "name": "Angel Wings",
+      "desc": "Be a samurai angel and help those in need!\nSadly， you can't fly.",
+      "msg": "No effect."
+    },
+    "61": {
+      "name": "Accessory 20",
+      "desc": "Accessory 20",
+      "msg": "No effect."
+    },
+    "62": {
+      "name": "Accessory 20",
+      "desc": "Accessory 20",
+      "msg": "No effect."
+    }
+  },
+  "prompts": [
+    "   I'll take it\n   Let me think",
+    "   Pay\n   Refuse",
+    "Money",
+    "\nreceived!",
+    "④Leave Shop"
+  ],
+  "shops": {
+    "0": [
+      "Welcome!",
+      "Which one?",
+      "You'll take this?",
+      "Thanks!",
+      "Payment， please.",
+      "You're short!",
+      "What?!",
+      "H-help!\nCatch that thief!",
+      "Thanks!\nCome again!",
+      "Your pack is full.",
+      "Right，\nthat's paid in full."
+    ],
+    "1": [
+      "Welcome!",
+      "Which one?",
+      "You'll take this?",
+      "Thanks!",
+      "Payment， please.",
+      "You're short!",
+      "Good grief!\nAnother one of those!",
+      "Someone!\nCatch that thief!",
+      "Thanks!\nCome again!",
+      "Your pack is full.",
+      "Right，\nthat's paid in full."
+    ],
+    "2": [
+      "Welcome， sir!",
+      "What would you like?",
+      "Will this one do?",
+      "Thank you kindly!",
+      "Payment， please.",
+      "That's not enough!",
+      "Wh-what did you say?!",
+      "S-someone!\nC-catch that man!",
+      "Thank you kindly!\nPlease come again.",
+      "Your pack is full.",
+      "Thank you.\nThat's the full sum."
+    ],
+    "3": [
+      "Welcome!",
+      "Which one?",
+      "You'll take this?",
+      "Thanks!",
+      "Payment， please.",
+      "You're short!",
+      "Good grief!\nAnother one of those!",
+      "Someone!\nCatch that thief!",
+      "Thanks!\nCome again!",
+      "Your pack is full.",
+      "Right，\nthat's paid in full."
+    ],
+    "4": [
+      "Welcome!",
+      "Which one?",
+      "You'll take this?",
+      "Thanks!",
+      "Payment， please.",
+      "You're short!",
+      "What?!",
+      "Someone!\nCatch that thief!",
+      "Thanks!\nCome again!",
+      "Your pack is full.",
+      "Right，\nthat's paid in full."
+    ],
+    "5": [
+      "Welcome!",
+      "Which one?",
+      "You'll take this?",
+      "Thanks!",
+      "Payment， please.",
+      "You're short!",
+      "Good grief!\nAnother one of those!",
+      "Someone!\nCatch that thief!",
+      "Thanks!\nCome again!",
+      "Your pack is full.",
+      "Right，\nthat's paid in full."
+    ],
+    "6": [
+      "Welcome!",
+      "Which one?",
+      "You'll take this?",
+      "Thanks!",
+      "Payment， please.",
+      "You're short!",
+      "Good grief!\nAnother one of those!",
+      "Someone!\nCatch that thief!",
+      "Thanks!\nCome again!",
+      "Your pack is full.",
+      "Right，\nthat's paid in full."
+    ],
+    "7": [
+      "Welcome!",
+      "Which one?",
+      "You'll take this?",
+      "Thanks!",
+      "Payment， please.",
+      "You're short!",
+      "Good grief!\nAnother one of those!",
+      "Someone!\nCatch that thief!",
+      "Thanks!\nCome again!",
+      "Your pack is full.",
+      "Right，\nthat's paid in full."
+    ],
+    "8": [
+      "Welcome!",
+      "Which one?",
+      "You'll take this?",
+      "Thanks!",
+      "Payment， please.",
+      "You're short!",
+      "Wh-what?!",
+      "Someone!\nCatch that thief!",
+      "Thanks!\nCome again!",
+      "Your pack is full.",
+      "Right，\nthat's paid in full."
+    ],
+    "9": [
+      "Welcome!",
+      "Which one?",
+      "You'll take this?",
+      "Thanks!",
+      "Payment， please.",
+      "You're short!",
+      "What?!",
+      "H-help!\nCatch that thief!",
+      "Thanks!\nCome again!",
+      "Your pack is full.",
+      "Right，\nthat's paid in full."
+    ],
+    "10": [
+      "Welcome!",
+      "Which one?",
+      "You'll take this?",
+      "Thanks!",
+      "Payment， please.",
+      "You're short!",
+      "Good grief!\nAnother one of those!",
+      "Someone!\nCatch that thief!",
+      "Thanks!\nCome again!",
+      "Your pack is full.",
+      "Right，\nthat's paid in full."
+    ],
+    "11": [
+      "Welcome!",
+      "Which one?",
+      "You'll take this?",
+      "Thanks!",
+      "Payment， please.",
+      "You're short!",
+      "What?!",
+      "H-help!\nCatch that thief!",
+      "Thanks!\nCome again!",
+      "Your pack is full.",
+      "Right，\nthat's paid in full."
+    ],
+    "12": [
+      "Welcome!",
+      "Which one?",
+      "You'll take this?",
+      "Thanks!",
+      "Payment， please.",
+      "You're short!",
+      "Good grief!\nAnother one of those!",
+      "Guards!",
+      "Thanks!\nCome again!",
+      "Your pack is full.",
+      "Right，\nthat's paid in full."
+    ]
+  }
+}

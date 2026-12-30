@@ -1,0 +1,202 @@
+{
+  "project": "ULJS00217 EN",
+  "references": [
+    "https://www.acquire.co.jp/wots2/story/e_scene_02.html",
+    "https://www.acquire.co.jp/wots2/story/e_people01.html"
+  ],
+  "places": {
+    "天原": "Amahara",
+    "天風": "Amakaze",
+    "天原神社": "Amahara Shrine",
+    "町外れ": "Edge of Town",
+    "沼田町": "Numata",
+    "大塚町": "Otsuka",
+    "柿沼町": "Kakinuma",
+    "青門組": "Aoto Gang",
+    "青門組屋敷": "Aoto HQ",
+    "奉行所": "Magistrate's Office"
+  },
+  "people": {
+    "さよ": {
+      "en": "Sayo",
+      "role": "Amakaze apprentice",
+      "voice": "Silent in the opening. Keep pauses and gestures.",
+      "reference": "1443, 1444"
+    },
+    "団八": {
+      "en": "Danpachi",
+      "role": "Runs the pleasure quarter",
+      "voice": "Direct and good-humored",
+      "reference": "1445:14080"
+    },
+    "千代": {
+      "en": "Chiyo",
+      "role": "Runs an errand for Dr. Genan",
+      "voice": "Teases the samurai while looking after the girl",
+      "reference": "1444:11010"
+    },
+    "舞風": {
+      "en": "Maikaze",
+      "role": "Courtesan",
+      "voice": "Formal and strict about work",
+      "reference": "1445:16920"
+    },
+    "弦庵": {
+      "en": "Dr. Genan",
+      "role": "Physician",
+      "reference": "1445:16292"
+    },
+    "京次郎": {
+      "en": "Kyojiro",
+      "reference": "1439:576"
+    },
+    "中村": {
+      "en": "Nakamura",
+      "reference": "1263:17"
+    },
+    "武藤": {
+      "en": "Muto",
+      "reference": "1263:18"
+    },
+    "一吉": {
+      "en": "Ichikichi",
+      "reference": "1263:20"
+    },
+    "仁平": {
+      "en": "Jinpei",
+      "reference": "1263:21"
+    },
+    "三太": {
+      "en": "Santa",
+      "reference": "1263:22"
+    },
+    "おぼろ": {
+      "en": "Oboro",
+      "reference": "1263:23"
+    },
+    "奈美": {
+      "en": "Nami",
+      "reference": "1263:24"
+    },
+    "半左衛門": {
+      "en": "Hanzaemon",
+      "reference": "1263:25"
+    },
+    "かすみ": {
+      "en": "Kasumi",
+      "reference": "1263:28"
+    },
+    "九三郎": {
+      "en": "Kusaburo",
+      "reference": "1263:30"
+    },
+    "堂島": {
+      "en": "Dojima",
+      "reference": "1263:32"
+    },
+    "保野": {
+      "en": "Yasuno",
+      "reference": "1263:38"
+    },
+    "紅屋": {
+      "en": "Beniya",
+      "reference": "1263:39"
+    },
+    "黒羽": {
+      "en": "Kuroha",
+      "reference": "1263:41"
+    },
+    "サブ次": {
+      "en": "Sabuji",
+      "reference": "1263:63"
+    },
+    "茂平": {
+      "en": "Mohei",
+      "reference": "1263:88"
+    },
+    "阿武吉": {
+      "en": "Abukichi",
+      "reference": "1263:89"
+    },
+    "志田": {
+      "en": "Shida",
+      "reference": "1263:90"
+    },
+    "小坪": {
+      "en": "Kotsubo",
+      "reference": "1263:108"
+    },
+    "大江丸": {
+      "en": "Oemaru",
+      "reference": "1263:109"
+    },
+    "落水": {
+      "en": "Rakusui",
+      "reference": "1263:110"
+    },
+    "太朗ノ助": {
+      "en": "Taronosuke",
+      "reference": "1263:111"
+    },
+    "万寿殿": {
+      "en": "Manju",
+      "reference": "1263:113"
+    },
+    "小泉": {
+      "en": "Koizumi",
+      "reference": "1263:158"
+    },
+    "西野": {
+      "en": "Nishino",
+      "reference": "1263:159"
+    },
+    "邑咲": {
+      "en": "Murasaki",
+      "reference": "1263:172"
+    },
+    "アンネ": {
+      "en": "Anne",
+      "reference": "1263:173"
+    },
+    "日向": {
+      "en": "Hyuga",
+      "reference": "1263:175"
+    },
+    "ラルフ": {
+      "en": "Ralph",
+      "reference": "1263:176"
+    },
+    "刈部": {
+      "en": "Karibe",
+      "reference": "1263:178"
+    },
+    "フェイスレス": {
+      "en": "Faceless",
+      "reference": "1263:179"
+    },
+    "豪次郎": {
+      "en": "Gojiro",
+      "reference": "1263:182"
+    },
+    "鉄生": {
+      "en": "Tessei",
+      "reference": "1262:91"
+    }
+  },
+  "terms": {
+    "文": "mon",
+    "構え": "Stance",
+    "硬度": "Dur.",
+    "体力": "Health",
+    "気力": "Stamina",
+    "質": "Quality",
+    "刀蔵": "Sword Vault",
+    "道具箱": "Item Box",
+    "技": "move",
+    "素魔": "Soma",
+    "同心": "Officer",
+    "岡引": "Constable",
+    "与力": "Lieutenant"
+  },
+  "style": "Use English titles when the relationship calls for them. Preserve stutters and silences. Check roster spellings before approval."
+}

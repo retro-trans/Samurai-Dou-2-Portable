@@ -1,0 +1,13 @@
+press start
+wait 1
+press up
+wait 0.4
+press circle
+wait 1
+shot work/ui/main.png
+press circle
+wait 1
+shot work/ui/difficulty.png
+press circle
+wait 3
+shot work/ui/character.png

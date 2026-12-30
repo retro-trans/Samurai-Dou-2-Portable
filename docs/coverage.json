@@ -1,0 +1,1298 @@
+[
+ {
+  "id": 1439,
+  "path": "JP/menu/menutext.txt",
+  "rows": 615,
+  "english": 615
+ },
+ {
+  "id": 1645,
+  "path": "JP/script/A00.sx",
+  "rows": 155,
+  "english": 154
+ },
+ {
+  "id": 1646,
+  "path": "JP/script/config.sx",
+  "rows": 1,
+  "english": 0
+ },
+ {
+  "id": 1539,
+  "path": "JP/script/CTX/flowerdef.sx",
+  "rows": 0,
+  "english": 0
+ },
+ {
+  "id": 1540,
+  "path": "JP/script/CTX/macro.sx",
+  "rows": 0,
+  "english": 0
+ },
+ {
+  "id": 1541,
+  "path": "JP/script/CTX/MaturiStart.sx",
+  "rows": 13,
+  "english": 0
+ },
+ {
+  "id": 1542,
+  "path": "JP/script/CTX/Opening.sx",
+  "rows": 3,
+  "english": 0
+ },
+ {
+  "id": 1443,
+  "path": "JP/script/CTX/TimeA/A01A1x.sx",
+  "rows": 117,
+  "english": 113
+ },
+ {
+  "id": 1444,
+  "path": "JP/script/CTX/TimeA/A01A3a.sx",
+  "rows": 35,
+  "english": 34
+ },
+ {
+  "id": 1445,
+  "path": "JP/script/CTX/TimeA/A01A4x.sx",
+  "rows": 78,
+  "english": 61
+ },
+ {
+  "id": 1446,
+  "path": "JP/script/CTX/TimeA/A01A5x.sx",
+  "rows": 46,
+  "english": 45
+ },
+ {
+  "id": 1447,
+  "path": "JP/script/CTX/TimeA/A01B1a.sx",
+  "rows": 30,
+  "english": 28
+ },
+ {
+  "id": 1448,
+  "path": "JP/script/CTX/TimeA/A01B2a.sx",
+  "rows": 37,
+  "english": 36
+ },
+ {
+  "id": 1449,
+  "path": "JP/script/CTX/TimeA/A01C2x.sx",
+  "rows": 57,
+  "english": 56
+ },
+ {
+  "id": 1450,
+  "path": "JP/script/CTX/TimeA/A01D1x.sx",
+  "rows": 56,
+  "english": 55
+ },
+ {
+  "id": 1451,
+  "path": "JP/script/CTX/TimeA/A02A1x.sx",
+  "rows": 59,
+  "english": 57
+ },
+ {
+  "id": 1452,
+  "path": "JP/script/CTX/TimeA/A02A2x.sx",
+  "rows": 59,
+  "english": 57
+ },
+ {
+  "id": 1453,
+  "path": "JP/script/CTX/TimeA/A02A3a.sx",
+  "rows": 17,
+  "english": 15
+ },
+ {
+  "id": 1454,
+  "path": "JP/script/CTX/TimeA/A02A3b.sx",
+  "rows": 33,
+  "english": 29
+ },
+ {
+  "id": 1455,
+  "path": "JP/script/CTX/TimeA/A02A3c.sx",
+  "rows": 41,
+  "english": 40
+ },
+ {
+  "id": 1456,
+  "path": "JP/script/CTX/TimeA/A02A4a.sx",
+  "rows": 17,
+  "english": 15
+ },
+ {
+  "id": 1457,
+  "path": "JP/script/CTX/TimeA/A02A4b.sx",
+  "rows": 33,
+  "english": 29
+ },
+ {
+  "id": 1458,
+  "path": "JP/script/CTX/TimeA/A02A4c.sx",
+  "rows": 40,
+  "english": 39
+ },
+ {
+  "id": 1459,
+  "path": "JP/script/CTX/TimeA/A02C1a.sx",
+  "rows": 14,
+  "english": 11
+ },
+ {
+  "id": 1460,
+  "path": "JP/script/CTX/TimeA/A02C1b.sx",
+  "rows": 10,
+  "english": 7
+ },
+ {
+  "id": 1461,
+  "path": "JP/script/CTX/TimeA/A02C1c.sx",
+  "rows": 14,
+  "english": 12
+ },
+ {
+  "id": 1462,
+  "path": "JP/script/CTX/TimeA/A02C1d.sx",
+  "rows": 11,
+  "english": 9
+ },
+ {
+  "id": 1463,
+  "path": "JP/script/CTX/TimeA/A02C1e.sx",
+  "rows": 52,
+  "english": 51
+ },
+ {
+  "id": 1464,
+  "path": "JP/script/CTX/TimeA/A03C1a.sx",
+  "rows": 37,
+  "english": 19
+ },
+ {
+  "id": 1465,
+  "path": "JP/script/CTX/TimeA/A03C1b.sx",
+  "rows": 9,
+  "english": 8
+ },
+ {
+  "id": 1466,
+  "path": "JP/script/CTX/TimeA/A03C1c.sx",
+  "rows": 12,
+  "english": 10
+ },
+ {
+  "id": 1467,
+  "path": "JP/script/CTX/TimeA/A03C1d.sx",
+  "rows": 45,
+  "english": 44
+ },
+ {
+  "id": 1468,
+  "path": "JP/script/CTX/TimeB/B01A1x.sx",
+  "rows": 54,
+  "english": 51
+ },
+ {
+  "id": 1469,
+  "path": "JP/script/CTX/TimeB/B01A2x.sx",
+  "rows": 82,
+  "english": 79
+ },
+ {
+  "id": 1470,
+  "path": "JP/script/CTX/TimeB/B01B1a.sx",
+  "rows": 22,
+  "english": 18
+ },
+ {
+  "id": 1471,
+  "path": "JP/script/CTX/TimeB/B01B1b.sx",
+  "rows": 31,
+  "english": 30
+ },
+ {
+  "id": 1472,
+  "path": "JP/script/CTX/TimeB/B01B2a.sx",
+  "rows": 22,
+  "english": 18
+ },
+ {
+  "id": 1473,
+  "path": "JP/script/CTX/TimeB/B01B2b.sx",
+  "rows": 34,
+  "english": 33
+ },
+ {
+  "id": 1474,
+  "path": "JP/script/CTX/TimeB/B01C1x.sx",
+  "rows": 37,
+  "english": 36
+ },
+ {
+  "id": 1475,
+  "path": "JP/script/CTX/TimeB/B01D1x.sx",
+  "rows": 36,
+  "english": 35
+ },
+ {
+  "id": 1476,
+  "path": "JP/script/CTX/TimeB/B02A1x.sx",
+  "rows": 32,
+  "english": 31
+ },
+ {
+  "id": 1477,
+  "path": "JP/script/CTX/TimeB/B02C1x.sx",
+  "rows": 45,
+  "english": 44
+ },
+ {
+  "id": 1478,
+  "path": "JP/script/CTX/TimeB/B02D1x.sx",
+  "rows": 73,
+  "english": 57
+ },
+ {
+  "id": 1479,
+  "path": "JP/script/CTX/TimeB/B03A1x.sx",
+  "rows": 31,
+  "english": 29
+ },
+ {
+  "id": 1480,
+  "path": "JP/script/CTX/TimeB/B03B1a.sx",
+  "rows": 112,
+  "english": 109
+ },
+ {
+  "id": 1481,
+  "path": "JP/script/CTX/TimeB/B03C1a.sx",
+  "rows": 40,
+  "english": 39
+ },
+ {
+  "id": 1482,
+  "path": "JP/script/CTX/TimeB/B03D1x.sx",
+  "rows": 66,
+  "english": 65
+ },
+ {
+  "id": 1483,
+  "path": "JP/script/CTX/TimeB/B04A1x.sx",
+  "rows": 10,
+  "english": 9
+ },
+ {
+  "id": 1484,
+  "path": "JP/script/CTX/TimeB/B05A1x.sx",
+  "rows": 8,
+  "english": 7
+ },
+ {
+  "id": 1485,
+  "path": "JP/script/CTX/TimeC/C01A1x.sx",
+  "rows": 52,
+  "english": 50
+ },
+ {
+  "id": 1486,
+  "path": "JP/script/CTX/TimeC/C01A2x.sx",
+  "rows": 18,
+  "english": 15
+ },
+ {
+  "id": 1487,
+  "path": "JP/script/CTX/TimeC/C01A3a.sx",
+  "rows": 33,
+  "english": 30
+ },
+ {
+  "id": 1488,
+  "path": "JP/script/CTX/TimeC/C01A3b.sx",
+  "rows": 17,
+  "english": 13
+ },
+ {
+  "id": 1489,
+  "path": "JP/script/CTX/TimeC/C01AFx.sx",
+  "rows": 4,
+  "english": 0
+ },
+ {
+  "id": 1490,
+  "path": "JP/script/CTX/TimeC/C01B1x.sx",
+  "rows": 34,
+  "english": 31
+ },
+ {
+  "id": 1491,
+  "path": "JP/script/CTX/TimeC/C01B2x.sx",
+  "rows": 41,
+  "english": 31
+ },
+ {
+  "id": 1492,
+  "path": "JP/script/CTX/TimeC/C01B3x.sx",
+  "rows": 23,
+  "english": 18
+ },
+ {
+  "id": 1493,
+  "path": "JP/script/CTX/TimeC/C01B4x.sx",
+  "rows": 45,
+  "english": 44
+ },
+ {
+  "id": 1494,
+  "path": "JP/script/CTX/TimeC/C01BFx.sx",
+  "rows": 3,
+  "english": 0
+ },
+ {
+  "id": 1495,
+  "path": "JP/script/CTX/TimeC/C01C1x.sx",
+  "rows": 41,
+  "english": 40
+ },
+ {
+  "id": 1496,
+  "path": "JP/script/CTX/TimeC/C01C2x.sx",
+  "rows": 32,
+  "english": 27
+ },
+ {
+  "id": 1497,
+  "path": "JP/script/CTX/TimeC/C01C3x.sx",
+  "rows": 44,
+  "english": 42
+ },
+ {
+  "id": 1498,
+  "path": "JP/script/CTX/TimeC/C01C4a.sx",
+  "rows": 29,
+  "english": 27
+ },
+ {
+  "id": 1499,
+  "path": "JP/script/CTX/TimeC/C01C4b.sx",
+  "rows": 16,
+  "english": 15
+ },
+ {
+  "id": 1500,
+  "path": "JP/script/CTX/TimeC/C01CFx.sx",
+  "rows": 16,
+  "english": 12
+ },
+ {
+  "id": 1501,
+  "path": "JP/script/CTX/TimeC/C01D1x.sx",
+  "rows": 46,
+  "english": 44
+ },
+ {
+  "id": 1502,
+  "path": "JP/script/CTX/TimeC/C01Z1x.sx",
+  "rows": 16,
+  "english": 13
+ },
+ {
+  "id": 1503,
+  "path": "JP/script/CTX/TimeC/C01ZFx.sx",
+  "rows": 2,
+  "english": 0
+ },
+ {
+  "id": 1504,
+  "path": "JP/script/CTX/TimeC/C02D1x.sx",
+  "rows": 7,
+  "english": 6
+ },
+ {
+  "id": 1505,
+  "path": "JP/script/CTX/TimeC/C02D2x.sx",
+  "rows": 43,
+  "english": 41
+ },
+ {
+  "id": 1506,
+  "path": "JP/script/CTX/TimeC/C03D1x.sx",
+  "rows": 62,
+  "english": 59
+ },
+ {
+  "id": 1507,
+  "path": "JP/script/CTX/TimeD/D01A1a.sx",
+  "rows": 4,
+  "english": 1
+ },
+ {
+  "id": 1508,
+  "path": "JP/script/CTX/TimeD/D01A1b.sx",
+  "rows": 18,
+  "english": 16
+ },
+ {
+  "id": 1509,
+  "path": "JP/script/CTX/TimeD/D01B1a.sx",
+  "rows": 22,
+  "english": 20
+ },
+ {
+  "id": 1510,
+  "path": "JP/script/CTX/TimeD/D01B1b.sx",
+  "rows": 111,
+  "english": 107
+ },
+ {
+  "id": 1511,
+  "path": "JP/script/CTX/TimeD/D01C1x.sx",
+  "rows": 44,
+  "english": 39
+ },
+ {
+  "id": 1512,
+  "path": "JP/script/CTX/TimeD/D01D1x.sx",
+  "rows": 12,
+  "english": 10
+ },
+ {
+  "id": 1513,
+  "path": "JP/script/CTX/TimeD/D02A1x.sx",
+  "rows": 27,
+  "english": 24
+ },
+ {
+  "id": 1514,
+  "path": "JP/script/CTX/TimeD/D02B1x.sx",
+  "rows": 45,
+  "english": 43
+ },
+ {
+  "id": 1515,
+  "path": "JP/script/CTX/TimeD/D02C1x.sx",
+  "rows": 39,
+  "english": 37
+ },
+ {
+  "id": 1516,
+  "path": "JP/script/CTX/TimeD/D02D1x.sx",
+  "rows": 53,
+  "english": 51
+ },
+ {
+  "id": 1517,
+  "path": "JP/script/CTX/TimeD/D03A1x.sx",
+  "rows": 38,
+  "english": 36
+ },
+ {
+  "id": 1518,
+  "path": "JP/script/CTX/TimeD/D04A1x.sx",
+  "rows": 76,
+  "english": 72
+ },
+ {
+  "id": 1519,
+  "path": "JP/script/CTX/TimeE/E01A1x.sx",
+  "rows": 30,
+  "english": 27
+ },
+ {
+  "id": 1520,
+  "path": "JP/script/CTX/TimeE/E01B1a.sx",
+  "rows": 14,
+  "english": 12
+ },
+ {
+  "id": 1521,
+  "path": "JP/script/CTX/TimeE/E01B1b.sx",
+  "rows": 40,
+  "english": 38
+ },
+ {
+  "id": 1522,
+  "path": "JP/script/CTX/TimeE/E01C1x.sx",
+  "rows": 63,
+  "english": 61
+ },
+ {
+  "id": 1523,
+  "path": "JP/script/CTX/TimeE/E01C2x.sx",
+  "rows": 23,
+  "english": 21
+ },
+ {
+  "id": 1524,
+  "path": "JP/script/CTX/TimeE/E01D1x.sx",
+  "rows": 54,
+  "english": 51
+ },
+ {
+  "id": 1525,
+  "path": "JP/script/CTX/TimeE/E01E1a.sx",
+  "rows": 6,
+  "english": 5
+ },
+ {
+  "id": 1526,
+  "path": "JP/script/CTX/TimeE/E01E1b.sx",
+  "rows": 21,
+  "english": 19
+ },
+ {
+  "id": 1527,
+  "path": "JP/script/CTX/TimeE/E01E1c.sx",
+  "rows": 45,
+  "english": 41
+ },
+ {
+  "id": 1528,
+  "path": "JP/script/CTX/TimeE/E02A1a.sx",
+  "rows": 44,
+  "english": 41
+ },
+ {
+  "id": 1529,
+  "path": "JP/script/CTX/TimeE/E02A1b.sx",
+  "rows": 5,
+  "english": 2
+ },
+ {
+  "id": 1530,
+  "path": "JP/script/CTX/TimeE/E02A1c.sx",
+  "rows": 20,
+  "english": 17
+ },
+ {
+  "id": 1531,
+  "path": "JP/script/CTX/TimeE/E02D1x.sx",
+  "rows": 34,
+  "english": 32
+ },
+ {
+  "id": 1532,
+  "path": "JP/script/CTX/TimeE/E02E1a.sx",
+  "rows": 6,
+  "english": 5
+ },
+ {
+  "id": 1533,
+  "path": "JP/script/CTX/TimeE/E02E1b.sx",
+  "rows": 19,
+  "english": 17
+ },
+ {
+  "id": 1534,
+  "path": "JP/script/CTX/TimeE/E02E1c.sx",
+  "rows": 37,
+  "english": 33
+ },
+ {
+  "id": 1535,
+  "path": "JP/script/CTX/TimeE/E03D1x.sx",
+  "rows": 17,
+  "english": 15
+ },
+ {
+  "id": 1536,
+  "path": "JP/script/CTX/TimeF/F01A1x.sx",
+  "rows": 33,
+  "english": 21
+ },
+ {
+  "id": 1537,
+  "path": "JP/script/CTX/TimeF/F01B1x.sx",
+  "rows": 44,
+  "english": 38
+ },
+ {
+  "id": 1538,
+  "path": "JP/script/CTX/TimeF/F01C1x.sx",
+  "rows": 7,
+  "english": 4
+ },
+ {
+  "id": 1647,
+  "path": "JP/script/eventsample.sx",
+  "rows": 9,
+  "english": 8
+ },
+ {
+  "id": 1648,
+  "path": "JP/script/flagID.sx",
+  "rows": 0,
+  "english": 0
+ },
+ {
+  "id": 1649,
+  "path": "JP/script/Iizuka.sx",
+  "rows": 61,
+  "english": 36
+ },
+ {
+  "id": 1650,
+  "path": "JP/script/kajiyatest.sx",
+  "rows": 36,
+  "english": 36
+ },
+ {
+  "id": 1651,
+  "path": "JP/script/kajiyatest2.sx",
+  "rows": 82,
+  "english": 82
+ },
+ {
+  "id": 1652,
+  "path": "JP/script/mapload.sx",
+  "rows": 12,
+  "english": 12
+ },
+ {
+  "id": 1543,
+  "path": "JP/script/Maze/maze00_00.sx",
+  "rows": 33,
+  "english": 32
+ },
+ {
+  "id": 1544,
+  "path": "JP/script/Maze/maze00_01.sx",
+  "rows": 2,
+  "english": 1
+ },
+ {
+  "id": 1545,
+  "path": "JP/script/Maze/maze00_02.sx",
+  "rows": 2,
+  "english": 1
+ },
+ {
+  "id": 1546,
+  "path": "JP/script/Maze/maze00_03.sx",
+  "rows": 49,
+  "english": 48
+ },
+ {
+  "id": 1547,
+  "path": "JP/script/Maze/maze00_04.sx",
+  "rows": 2,
+  "english": 1
+ },
+ {
+  "id": 1548,
+  "path": "JP/script/Maze/maze00_05.sx",
+  "rows": 2,
+  "english": 1
+ },
+ {
+  "id": 1549,
+  "path": "JP/script/Maze/maze00_06.sx",
+  "rows": 2,
+  "english": 1
+ },
+ {
+  "id": 1550,
+  "path": "JP/script/Maze/maze00_07.sx",
+  "rows": 55,
+  "english": 54
+ },
+ {
+  "id": 1551,
+  "path": "JP/script/Maze/maze00_08.sx",
+  "rows": 2,
+  "english": 1
+ },
+ {
+  "id": 1552,
+  "path": "JP/script/Maze/maze00_09.sx",
+  "rows": 2,
+  "english": 1
+ },
+ {
+  "id": 1553,
+  "path": "JP/script/Maze/maze00_10.sx",
+  "rows": 2,
+  "english": 1
+ },
+ {
+  "id": 1554,
+  "path": "JP/script/Maze/maze00_11.sx",
+  "rows": 103,
+  "english": 97
+ },
+ {
+  "id": 1555,
+  "path": "JP/script/Maze/maze01_00.sx",
+  "rows": 33,
+  "english": 32
+ },
+ {
+  "id": 1556,
+  "path": "JP/script/Maze/maze01_01.sx",
+  "rows": 2,
+  "english": 1
+ },
+ {
+  "id": 1557,
+  "path": "JP/script/Maze/maze01_02.sx",
+  "rows": 8,
+  "english": 7
+ },
+ {
+  "id": 1558,
+  "path": "JP/script/Maze/maze01_03.sx",
+  "rows": 49,
+  "english": 48
+ },
+ {
+  "id": 1559,
+  "path": "JP/script/Maze/maze01_04.sx",
+  "rows": 2,
+  "english": 1
+ },
+ {
+  "id": 1560,
+  "path": "JP/script/Maze/maze01_05.sx",
+  "rows": 2,
+  "english": 1
+ },
+ {
+  "id": 1561,
+  "path": "JP/script/Maze/maze01_06.sx",
+  "rows": 12,
+  "english": 11
+ },
+ {
+  "id": 1562,
+  "path": "JP/script/Maze/maze01_07.sx",
+  "rows": 55,
+  "english": 54
+ },
+ {
+  "id": 1563,
+  "path": "JP/script/Maze/maze01_08.sx",
+  "rows": 2,
+  "english": 1
+ },
+ {
+  "id": 1564,
+  "path": "JP/script/Maze/maze01_09.sx",
+  "rows": 2,
+  "english": 1
+ },
+ {
+  "id": 1565,
+  "path": "JP/script/Maze/maze01_10.sx",
+  "rows": 6,
+  "english": 5
+ },
+ {
+  "id": 1566,
+  "path": "JP/script/Maze/maze01_11.sx",
+  "rows": 103,
+  "english": 97
+ },
+ {
+  "id": 1567,
+  "path": "JP/script/Maze/maze02_00.sx",
+  "rows": 33,
+  "english": 32
+ },
+ {
+  "id": 1568,
+  "path": "JP/script/Maze/maze02_01.sx",
+  "rows": 2,
+  "english": 1
+ },
+ {
+  "id": 1569,
+  "path": "JP/script/Maze/maze02_02.sx",
+  "rows": 2,
+  "english": 1
+ },
+ {
+  "id": 1570,
+  "path": "JP/script/Maze/maze02_03.sx",
+  "rows": 49,
+  "english": 48
+ },
+ {
+  "id": 1571,
+  "path": "JP/script/Maze/maze02_04.sx",
+  "rows": 2,
+  "english": 1
+ },
+ {
+  "id": 1572,
+  "path": "JP/script/Maze/maze02_05.sx",
+  "rows": 2,
+  "english": 1
+ },
+ {
+  "id": 1573,
+  "path": "JP/script/Maze/maze02_06.sx",
+  "rows": 2,
+  "english": 1
+ },
+ {
+  "id": 1574,
+  "path": "JP/script/Maze/maze02_07.sx",
+  "rows": 55,
+  "english": 54
+ },
+ {
+  "id": 1575,
+  "path": "JP/script/Maze/maze02_08.sx",
+  "rows": 2,
+  "english": 1
+ },
+ {
+  "id": 1576,
+  "path": "JP/script/Maze/maze02_09.sx",
+  "rows": 2,
+  "english": 1
+ },
+ {
+  "id": 1577,
+  "path": "JP/script/Maze/maze02_10.sx",
+  "rows": 2,
+  "english": 1
+ },
+ {
+  "id": 1578,
+  "path": "JP/script/Maze/maze02_11.sx",
+  "rows": 102,
+  "english": 96
+ },
+ {
+  "id": 1579,
+  "path": "JP/script/Maze/maze03_00.sx",
+  "rows": 33,
+  "english": 32
+ },
+ {
+  "id": 1580,
+  "path": "JP/script/Maze/maze03_01.sx",
+  "rows": 2,
+  "english": 1
+ },
+ {
+  "id": 1581,
+  "path": "JP/script/Maze/maze03_02.sx",
+  "rows": 2,
+  "english": 1
+ },
+ {
+  "id": 1582,
+  "path": "JP/script/Maze/maze03_03.sx",
+  "rows": 49,
+  "english": 48
+ },
+ {
+  "id": 1583,
+  "path": "JP/script/Maze/maze03_04.sx",
+  "rows": 2,
+  "english": 1
+ },
+ {
+  "id": 1584,
+  "path": "JP/script/Maze/maze03_05.sx",
+  "rows": 2,
+  "english": 1
+ },
+ {
+  "id": 1585,
+  "path": "JP/script/Maze/maze03_06.sx",
+  "rows": 2,
+  "english": 1
+ },
+ {
+  "id": 1586,
+  "path": "JP/script/Maze/maze03_07.sx",
+  "rows": 55,
+  "english": 54
+ },
+ {
+  "id": 1587,
+  "path": "JP/script/Maze/maze03_08.sx",
+  "rows": 2,
+  "english": 1
+ },
+ {
+  "id": 1588,
+  "path": "JP/script/Maze/maze03_09.sx",
+  "rows": 2,
+  "english": 1
+ },
+ {
+  "id": 1589,
+  "path": "JP/script/Maze/maze03_10.sx",
+  "rows": 2,
+  "english": 1
+ },
+ {
+  "id": 1590,
+  "path": "JP/script/Maze/maze03_11.sx",
+  "rows": 102,
+  "english": 96
+ },
+ {
+  "id": 1653,
+  "path": "JP/script/obata.sx",
+  "rows": 2,
+  "english": 0
+ },
+ {
+  "id": 1654,
+  "path": "JP/script/OnMapEnter.sx",
+  "rows": 1,
+  "english": 0
+ },
+ {
+  "id": 1591,
+  "path": "JP/script/samples/battlesamp.sx",
+  "rows": 31,
+  "english": 31
+ },
+ {
+  "id": 1592,
+  "path": "JP/script/samples/CharaSample.sx",
+  "rows": 31,
+  "english": 30
+ },
+ {
+  "id": 1593,
+  "path": "JP/script/samples/ctxsample.sx",
+  "rows": 2,
+  "english": 0
+ },
+ {
+  "id": 1594,
+  "path": "JP/script/samples/face.sx",
+  "rows": 2,
+  "english": 0
+ },
+ {
+  "id": 1595,
+  "path": "JP/script/samples/shop.sx",
+  "rows": 0,
+  "english": 0
+ },
+ {
+  "id": 1596,
+  "path": "JP/script/samples/VoicePlay.sx",
+  "rows": 3,
+  "english": 1
+ },
+ {
+  "id": 1655,
+  "path": "JP/script/serifdat2.sx",
+  "rows": 1298,
+  "english": 1298
+ },
+ {
+  "id": 1597,
+  "path": "JP/script/Shop/amakaze/douguya.sx",
+  "rows": 3,
+  "english": 2
+ },
+ {
+  "id": 1598,
+  "path": "JP/script/Shop/amakaze/gofukuya.sx",
+  "rows": 3,
+  "english": 2
+ },
+ {
+  "id": 1599,
+  "path": "JP/script/Shop/amakaze/izakaya.sx",
+  "rows": 24,
+  "english": 23
+ },
+ {
+  "id": 1600,
+  "path": "JP/script/Shop/amakaze/kanzasiya.sx",
+  "rows": 3,
+  "english": 2
+ },
+ {
+  "id": 1601,
+  "path": "JP/script/Shop/amakaze/komamonoya.sx",
+  "rows": 3,
+  "english": 2
+ },
+ {
+  "id": 1602,
+  "path": "JP/script/Shop/amakaze/yukaku.sx",
+  "rows": 22,
+  "english": 21
+ },
+ {
+  "id": 1603,
+  "path": "JP/script/Shop/kakinuma/izakaya.sx",
+  "rows": 24,
+  "english": 23
+ },
+ {
+  "id": 1604,
+  "path": "JP/script/Shop/kakinuma/syokuji.sx",
+  "rows": 26,
+  "english": 25
+ },
+ {
+  "id": 1605,
+  "path": "JP/script/Shop/kakinuma/tyaya.sx",
+  "rows": 22,
+  "english": 21
+ },
+ {
+  "id": 1606,
+  "path": "JP/script/Shop/kakinuma/yadoya.sx",
+  "rows": 18,
+  "english": 17
+ },
+ {
+  "id": 1607,
+  "path": "JP/script/Shop/numata/kajiya.sx",
+  "rows": 88,
+  "english": 86
+ },
+ {
+  "id": 1608,
+  "path": "JP/script/Shop/numata/sento_m.sx",
+  "rows": 19,
+  "english": 18
+ },
+ {
+  "id": 1609,
+  "path": "JP/script/Shop/numata/sento_w.sx",
+  "rows": 19,
+  "english": 18
+ },
+ {
+  "id": 1610,
+  "path": "JP/script/Shop/numata/syokuji.sx",
+  "rows": 25,
+  "english": 24
+ },
+ {
+  "id": 1611,
+  "path": "JP/script/Shop/numata/yaoya.sx",
+  "rows": 3,
+  "english": 2
+ },
+ {
+  "id": 1612,
+  "path": "JP/script/Shop/ootemon/syokuji.sx",
+  "rows": 26,
+  "english": 25
+ },
+ {
+  "id": 1613,
+  "path": "JP/script/Shop/ootemon/tyaya.sx",
+  "rows": 22,
+  "english": 21
+ },
+ {
+  "id": 1614,
+  "path": "JP/script/Shop/ootemon/yadoya.sx",
+  "rows": 19,
+  "english": 18
+ },
+ {
+  "id": 1615,
+  "path": "JP/script/Shop/ootuka/douguya.sx",
+  "rows": 3,
+  "english": 2
+ },
+ {
+  "id": 1616,
+  "path": "JP/script/Shop/ootuka/izakaya.sx",
+  "rows": 3,
+  "english": 2
+ },
+ {
+  "id": 1617,
+  "path": "JP/script/Shop/ootuka/komamonoya.sx",
+  "rows": 3,
+  "english": 2
+ },
+ {
+  "id": 1618,
+  "path": "JP/script/Shop/ootuka/kusuriya.sx",
+  "rows": 3,
+  "english": 2
+ },
+ {
+  "id": 1619,
+  "path": "JP/script/Shop/ootuka/myhome.sx",
+  "rows": 1,
+  "english": 0
+ },
+ {
+  "id": 1620,
+  "path": "JP/script/Shop/ootuka/yaoya.sx",
+  "rows": 3,
+  "english": 2
+ },
+ {
+  "id": 1627,
+  "path": "JP/script/Shop/prison.sx",
+  "rows": 9,
+  "english": 8
+ },
+ {
+  "id": 1621,
+  "path": "JP/script/Shop/shikano/doujyo.sx",
+  "rows": 73,
+  "english": 72
+ },
+ {
+  "id": 1622,
+  "path": "JP/script/Shop/shikano/syokuji.sx",
+  "rows": 27,
+  "english": 26
+ },
+ {
+  "id": 1628,
+  "path": "JP/script/Shop/shop.sx",
+  "rows": 31,
+  "english": 30
+ },
+ {
+  "id": 1623,
+  "path": "JP/script/Shop/zinzya/douguya.sx",
+  "rows": 3,
+  "english": 2
+ },
+ {
+  "id": 1624,
+  "path": "JP/script/Shop/zinzya/komamonoya.sx",
+  "rows": 3,
+  "english": 2
+ },
+ {
+  "id": 1625,
+  "path": "JP/script/Shop/zinzya/syokuji.sx",
+  "rows": 27,
+  "english": 26
+ },
+ {
+  "id": 1626,
+  "path": "JP/script/Shop/zinzya/tyaya.sx",
+  "rows": 26,
+  "english": 25
+ },
+ {
+  "id": 1656,
+  "path": "JP/script/StartUp2.sx",
+  "rows": 61,
+  "english": 2
+ },
+ {
+  "id": 1629,
+  "path": "JP/script/Users/a_endo_test00.sx",
+  "rows": 47,
+  "english": 39
+ },
+ {
+  "id": 1630,
+  "path": "JP/script/Users/a_endo_test01.sx",
+  "rows": 30,
+  "english": 5
+ },
+ {
+  "id": 1631,
+  "path": "JP/script/Users/a_endo_test02.sx",
+  "rows": 10,
+  "english": 0
+ },
+ {
+  "id": 1632,
+  "path": "JP/script/Users/a_endo_test03.sx",
+  "rows": 11,
+  "english": 10
+ },
+ {
+  "id": 1633,
+  "path": "JP/script/Users/a_endo_test04.sx",
+  "rows": 30,
+  "english": 1
+ },
+ {
+  "id": 1634,
+  "path": "JP/script/Users/a_endo_test05.sx",
+  "rows": 19,
+  "english": 8
+ },
+ {
+  "id": 1635,
+  "path": "JP/script/Users/k_endo_test.sx",
+  "rows": 32,
+  "english": 30
+ },
+ {
+  "id": 1636,
+  "path": "JP/script/Users/k_endo_test1.sx",
+  "rows": 10,
+  "english": 8
+ },
+ {
+  "id": 1637,
+  "path": "JP/script/Users/k_endo_test2.sx",
+  "rows": 78,
+  "english": 75
+ },
+ {
+  "id": 1638,
+  "path": "JP/script/Users/k_endo_test3.sx",
+  "rows": 25,
+  "english": 23
+ },
+ {
+  "id": 1639,
+  "path": "JP/script/Users/LoadDebug.sx",
+  "rows": 1,
+  "english": 0
+ },
+ {
+  "id": 1640,
+  "path": "JP/script/Users/sawaki_test.sx",
+  "rows": 0,
+  "english": 0
+ },
+ {
+  "id": 1641,
+  "path": "JP/script/Users/ToraNeko.sx",
+  "rows": 11,
+  "english": 7
+ },
+ {
+  "id": 1642,
+  "path": "JP/script/Users/tuchi_test.sx",
+  "rows": 1,
+  "english": 0
+ },
+ {
+  "id": 1643,
+  "path": "JP/script/Users/yusa_test.sx",
+  "rows": 3,
+  "english": 2
+ },
+ {
+  "id": 1644,
+  "path": "JP/script/Users/z_gusa_test.sx",
+  "rows": 2,
+  "english": 2
+ },
+ {
+  "id": 5900,
+  "path": "JP/vs/netErrMsg.txt",
+  "rows": 10,
+  "english": 10
+ }
+]

@@ -1,0 +1,1027 @@
+{
+  "0": [
+    "Way of the Samurai 2",
+    "",
+    "Staff"
+  ],
+  "1": [
+    "Planning/Development",
+    "",
+    "ACQUIRE Corp."
+  ],
+  "2": [
+    "Production Director",
+    "",
+    "Takuma Endo"
+  ],
+  "3": [
+    "Director",
+    "",
+    "Tomohiro Tsuchida"
+  ],
+  "4": [
+    "Original Concept",
+    "",
+    "Koshi Nakanishi"
+  ],
+  "5": [
+    "Art Direction",
+    "",
+    "Toshio Koike"
+  ],
+  "6": [
+    "",
+    "",
+    "Akiyoshi Kakinuma"
+  ],
+  "7": [
+    "Lead Animator",
+    "",
+    "Takamitsu Nakahama"
+  ],
+  "8": [
+    "Lead Programmer",
+    "",
+    "Masatoshi Washimi"
+  ],
+  "9": [
+    "Programming",
+    "",
+    "Satoru Koyama"
+  ],
+  "10": [
+    "",
+    "",
+    "Tetsuya Iizuka"
+  ],
+  "11": [
+    "",
+    "",
+    "Tomohiro Saito"
+  ],
+  "12": [
+    "",
+    "",
+    "Akira Endo"
+  ],
+  "13": [
+    "Audio Programming",
+    "",
+    "Nobuhiro Momiyama"
+  ],
+  "14": [
+    "GS Programming",
+    "",
+    "Kohei Kamata"
+  ],
+  "15": [
+    "Programming Support",
+    "",
+    "Naoki Saegusa"
+  ],
+  "16": [
+    "",
+    "",
+    "Nobuhiro Obata"
+  ],
+  "17": [
+    "",
+    "",
+    "Kazuhiro Hanai"
+  ],
+  "18": [
+    "",
+    "",
+    "Tomohiro Tsuchida"
+  ],
+  "19": [
+    "Event Scripting",
+    "",
+    "Fumio Yusa"
+  ],
+  "20": [
+    "",
+    "",
+    "Haruyuki Ohashi"
+  ],
+  "21": [
+    "",
+    "",
+    "Hiroaki Sawaki"
+  ],
+  "22": [
+    "Lead Game Designer",
+    "",
+    "Kojiro Endo"
+  ],
+  "23": [
+    "Battle Design",
+    "",
+    "Tomonori Kawanishi"
+  ],
+  "24": [
+    "Free Scene Design",
+    "",
+    "Keisuke Kanayama"
+  ],
+  "25": [
+    "Game Design Support",
+    "",
+    "Nobuo Otani"
+  ],
+  "26": [
+    "",
+    "",
+    "Hiroaki Matsukawa"
+  ],
+  "27": [
+    "Character Design",
+    "",
+    "Toshio Koike"
+  ],
+  "28": [
+    "",
+    "",
+    "Ayako Takenaga"
+  ],
+  "29": [
+    "",
+    "",
+    "Midori Motozawa"
+  ],
+  "30": [
+    "",
+    "",
+    "Shigeo Kasuya"
+  ],
+  "31": [
+    "",
+    "",
+    "Ayako Tanaka"
+  ],
+  "32": [
+    "Map Design",
+    "",
+    "Akiyoshi Kakinuma"
+  ],
+  "33": [
+    "",
+    "",
+    "Kosuke Shikano"
+  ],
+  "34": [
+    "",
+    "",
+    "Akihiko Otsuka"
+  ],
+  "35": [
+    "",
+    "",
+    "Atsushi Numata"
+  ],
+  "36": [
+    "Art Support",
+    "",
+    "Sachiyo Watanabe"
+  ],
+  "37": [
+    "",
+    "",
+    "Go Takahashi"
+  ],
+  "38": [
+    "Animation",
+    "",
+    "Tetsuya Toyoshima"
+  ],
+  "39": [
+    "",
+    "",
+    "Masaki Kawakami"
+  ],
+  "40": [
+    "",
+    "",
+    "Richie Casper"
+  ],
+  "41": [
+    "Opening Movie",
+    "",
+    "Yoshikazu Takenouchi"
+  ],
+  "42": [
+    "",
+    "",
+    "Yumiko Sugiyama"
+  ],
+  "43": [
+    "",
+    "",
+    "Yusuke Okuda"
+  ],
+  "44": [
+    "",
+    "",
+    "Chiharu Hayashi"
+  ],
+  "45": [
+    "Special Thanks",
+    "",
+    "Sadahisa Mae"
+  ],
+  "46": [
+    "",
+    "",
+    "Yuki Kawaji"
+  ],
+  "47": [
+    "",
+    "",
+    "Naotaka Ueki"
+  ],
+  "48": [
+    "",
+    "",
+    "Takashi Iwama"
+  ],
+  "49": [
+    "",
+    "",
+    "Tetsuya Kimura"
+  ],
+  "50": [
+    "",
+    "",
+    "Shin Matsunami"
+  ],
+  "51": [
+    "",
+    "",
+    "Kazunari Hirata"
+  ],
+  "52": [
+    "",
+    "",
+    "Takaharu Yoshida"
+  ],
+  "53": [
+    "",
+    "",
+    "Masaya Takeuchi"
+  ],
+  "54": [
+    "",
+    "",
+    "Makiko Okuda"
+  ],
+  "55": [
+    "",
+    "",
+    "Toshihide Hatanaka"
+  ],
+  "56": [
+    "",
+    "",
+    "Masashi Hanyu"
+  ],
+  "57": [
+    "",
+    "",
+    "Naoshi Ito"
+  ],
+  "58": [
+    "",
+    "",
+    "Yumiko Sugihara"
+  ],
+  "59": [
+    "",
+    "",
+    "Hiroko Yoshimi"
+  ],
+  "60": [
+    "Script Production",
+    "",
+    "Scenario Factory Gekko"
+  ],
+  "61": [
+    "Scenario Director",
+    "",
+    "Tomohiro Takeda"
+  ],
+  "62": [
+    "Lead Writer",
+    "",
+    "Kei Shigema"
+  ],
+  "63": [
+    "Writers",
+    "",
+    "Katsuyuki Kuriyama"
+  ],
+  "64": [
+    "",
+    "",
+    "Takuya Okumura"
+  ],
+  "65": [
+    "Writing Support",
+    "",
+    "Junichiro Nakaoka"
+  ],
+  "66": [
+    "Music Production",
+    "",
+    "Mega-alpha Inc."
+  ],
+  "67": [
+    "Composer/Producer",
+    "",
+    "Noriyuki Alpha Asakura"
+  ],
+  "68": [
+    "Mixing Engineers",
+    "",
+    "Kazuo Kuwabara"
+  ],
+  "69": [
+    "",
+    "",
+    "Kentaro"
+  ],
+  "70": [
+    "",
+    "",
+    "Noriyuki Asakura"
+  ],
+  "71": [
+    "Music Programming",
+    "",
+    "Noriyuki Asakura"
+  ],
+  "72": [
+    "",
+    "",
+    "Kentaro"
+  ],
+  "73": [
+    "Vocals",
+    "",
+    "Tomoko Shibata"
+  ],
+  "74": [
+    "",
+    "",
+    "Ryota Taneji"
+  ],
+  "75": [
+    "Acoustic/Elec. Guitar",
+    "",
+    "Kiyotsugu Amano"
+  ],
+  "76": [
+    "Quena",
+    "",
+    "Takamasa Segi"
+  ],
+  "77": [
+    "Violin",
+    "",
+    "Yuichiro Goto"
+  ],
+  "78": [
+    "Accordion",
+    "",
+    "Yoshihiro Tomonari"
+  ],
+  "79": [
+    "Sound Effects",
+    "",
+    "Two-Five Ltd."
+  ],
+  "80": [
+    "Sound Producer",
+    "",
+    "Hiroshi Horiguchi"
+  ],
+  "81": [
+    "Chief Engineer",
+    "",
+    "Tomokazu Ushiyama"
+  ],
+  "82": [
+    "Sound Design",
+    "",
+    "Kosei Muraki"
+  ],
+  "83": [
+    "",
+    "",
+    "Toshihiko Kon"
+  ],
+  "84": [
+    "",
+    "",
+    "Takamasa Hirao"
+  ],
+  "85": [
+    "Voice Cast",
+    "",
+    "Mausu Promotion"
+  ],
+  "86": [
+    "Player Character",
+    "",
+    ""
+  ],
+  "87": [
+    "  Youth",
+    "",
+    "Makoto Aoki"
+  ],
+  "88": [
+    "  Young Man",
+    "",
+    "Yasuyuki Kase"
+  ],
+  "89": [
+    "  Mature Man",
+    "",
+    "Keijin Okuda"
+  ],
+  "90": [
+    "  Androgynous",
+    "",
+    "Akira Ishida"
+  ],
+  "91": [
+    "Swordswoman",
+    "",
+    "Maki Mizuma"
+  ],
+  "92": [
+    "Female Ninja",
+    "",
+    "Ayako Ito"
+  ],
+  "93": [
+    "Y. Kuroha of Mikawa",
+    "",
+    "Naomi Kusumi"
+  ],
+  "94": [
+    "Goshiro Muto",
+    "",
+    "Toshiaki Kuwahara"
+  ],
+  "95": [
+    "Kureemon Yasuno",
+    "",
+    "Masayuki Kato"
+  ],
+  "96": [
+    "Sosuke Nakamura",
+    "",
+    "Masakazu Suzuki"
+  ],
+  "97": [
+    "Hanzaemon Takanuma",
+    "",
+    "Toshitaka Shimizu"
+  ],
+  "98": [
+    "Kyojiro Kagenuma",
+    "",
+    "Akiko Koike"
+  ],
+  "99": [
+    "Ichikichi/Jinpei/Santa",
+    "",
+    "Yasumichi Kushida"
+  ],
+  "100": [
+    "Kasumi of Amahara",
+    "",
+    "Masako Inui"
+  ],
+  "101": [
+    "Sayo",
+    "",
+    "Asuka Tanii"
+  ],
+  "102": [
+    "Maikaze",
+    "",
+    "Takako Kodama"
+  ],
+  "103": [
+    "Nami van Basten",
+    "",
+    "Miyuki Sawashiro"
+  ],
+  "104": [
+    "Danpachi",
+    "",
+    "Hiromichi Kogami"
+  ],
+  "105": [
+    "Kakubei Beniya",
+    "",
+    "Takahiro Yoshino"
+  ],
+  "106": [
+    "Chiyo/Oboro",
+    "",
+    "Yuki Hamano"
+  ],
+  "107": [
+    "Kusaburo",
+    "",
+    "Satoru Tsugawa"
+  ],
+  "108": [
+    "Dr. Genan",
+    "",
+    "Atsushi Imaruoka"
+  ],
+  "109": [
+    "Bunkichi of Aoni",
+    "",
+    "Soichiro Shibata"
+  ],
+  "110": [
+    "Otomi",
+    "",
+    "Hikari Yono"
+  ],
+  "111": [
+    "Nishino the Ronin",
+    "",
+    "Naoki Bando"
+  ],
+  "112": [
+    "Aoto Henchman",
+    "",
+    "Masahiko Tanaka"
+  ],
+  "113": [
+    "Constable",
+    "",
+    "Akimitsu Takase"
+  ],
+  "114": [
+    "Officer",
+    "",
+    "Daisuke Egawa"
+  ],
+  "115": [
+    "Samurai",
+    "",
+    "Hideo Watanabe"
+  ],
+  "116": [
+    "Townsperson",
+    "",
+    "Setsu Ohashi"
+  ],
+  "117": [
+    "Town Girl",
+    "",
+    "Masayo Hosono"
+  ],
+  "118": [
+    "Child",
+    "",
+    "Eriko Kigawa"
+  ],
+  "119": [
+    "Flute Monk",
+    "",
+    "Toshiaki Kuwahara"
+  ],
+  "120": [
+    "Blacksmith",
+    "",
+    "Atsushi Imaruoka"
+  ],
+  "121": [
+    "Dojo Master",
+    "",
+    "Yosuke Akimoto"
+  ],
+  "122": [
+    "Coordinator",
+    "",
+    "Tomonori Miyamoto"
+  ],
+  "123": [
+    "Studio",
+    "",
+    "Seion / Masato Muto"
+  ],
+  "124": [
+    "Motion Actors",
+    "",
+    ""
+  ],
+  "125": [
+    "",
+    "Japan Action Enterprise",
+    ""
+  ],
+  "126": [
+    "",
+    "",
+    "2tom Kitagawa"
+  ],
+  "127": [
+    "",
+    "Action Team Pro Fighter",
+    ""
+  ],
+  "128": [
+    "",
+    "",
+    "Takayuki Nakayama"
+  ],
+  "129": [
+    "",
+    "",
+    "Mayumi Yamanouchi"
+  ],
+  "130": [
+    "Capture Studio",
+    "",
+    "Studio ACQUIRE"
+  ],
+  "131": [
+    "Technical Director",
+    "",
+    "Yoshiaki Arimura"
+  ],
+  "132": [
+    "Motion Design",
+    "",
+    "Masaki Kawakami"
+  ],
+  "133": [
+    "",
+    "",
+    "Richie Casper"
+  ],
+  "134": [
+    "",
+    "",
+    "Takamitsu Nakahama"
+  ],
+  "135": [
+    "",
+    "",
+    "Tetsuya Toyoshima"
+  ],
+  "136": [
+    "Testing",
+    "",
+    "Pole To Win Inc."
+  ],
+  "137": [
+    "Publisher",
+    "",
+    "Spike Co. Ltd."
+  ],
+  "138": [
+    "Production",
+    "",
+    "Yoshinori Terasawa"
+  ],
+  "139": [
+    "Advertising",
+    "",
+    "Ryota Haino"
+  ],
+  "140": [
+    "Public Relations",
+    "",
+    "Hiroshi Hiratsuka"
+  ],
+  "141": [
+    "",
+    "",
+    "Mikiko Umemura"
+  ],
+  "142": [
+    "Instruction Manual",
+    "",
+    "Hiroyuki Yamaguchi"
+  ],
+  "143": [
+    "Production Support",
+    "",
+    "Yasuhiro Iizuka"
+  ],
+  "144": [
+    "",
+    "",
+    "Takeshi Kaneko"
+  ],
+  "145": [
+    "",
+    "",
+    "Nobuyasu Motoki"
+  ],
+  "146": [
+    "Sales",
+    "",
+    "Atsushi Narui"
+  ],
+  "147": [
+    "",
+    "",
+    "Tomoko Asakawa"
+  ],
+  "148": [
+    "Website Management",
+    "",
+    "Hiroyuki Takahashi"
+  ],
+  "149": [
+    "",
+    "",
+    "Yuina Shibayama"
+  ],
+  "150": [
+    "Production Manager",
+    "",
+    "Maki Kimura"
+  ],
+  "151": [
+    "Executive Producer",
+    "",
+    "Mitsutoshi Sakurai"
+  ],
+  "152": [
+    "Samurai 2 Portable",
+    "",
+    "Staff"
+  ],
+  "153": [
+    "",
+    "ACQUIRE Corp.",
+    ""
+  ],
+  "154": [
+    "Project Manager",
+    "",
+    "Tomohiro Tsuchida"
+  ],
+  "155": [
+    "Producer",
+    "",
+    "Kojiro Endo"
+  ],
+  "156": [
+    "Director",
+    "",
+    "Fumio Yusa"
+  ],
+  "157": [
+    "Technical Director",
+    "",
+    "Kohei Kamata"
+  ],
+  "158": [
+    "Programmers",
+    "",
+    "Satoshi Hasegawa"
+  ],
+  "159": [
+    "",
+    "",
+    "Ryo Katsurada"
+  ],
+  "160": [
+    "",
+    "",
+    "Toshiyuki Hibi"
+  ],
+  "161": [
+    "Game Design",
+    "",
+    "Nobuo Otani"
+  ],
+  "162": [
+    "",
+    "",
+    "Keisuke Miyauchi"
+  ],
+  "163": [
+    "",
+    "",
+    "Kinta Sato"
+  ],
+  "164": [
+    "Art Director",
+    "",
+    "Toshio Koike"
+  ],
+  "165": [
+    "Character Design",
+    "",
+    "Kozue Takahashi"
+  ],
+  "166": [
+    "",
+    "",
+    "Kohei Nakamura"
+  ],
+  "167": [
+    "",
+    "",
+    "Mai Nakashita"
+  ],
+  "168": [
+    "Map Design",
+    "",
+    "Akiko Iwamatsu"
+  ],
+  "169": [
+    "",
+    "",
+    "Akihiko Otsuka"
+  ],
+  "170": [
+    "",
+    "",
+    "Ryuta Uchiyama"
+  ],
+  "171": [
+    "2D Design",
+    "",
+    "Masaya Yamazaki"
+  ],
+  "172": [
+    "",
+    "Zerodiv Inc.",
+    ""
+  ],
+  "173": [
+    "Programmer",
+    "",
+    "Kazuya Yamagishi"
+  ],
+  "174": [
+    "",
+    "Spike Co. Ltd.",
+    ""
+  ],
+  "175": [
+    "Production",
+    "",
+    "Yoshinori Terasawa"
+  ],
+  "176": [
+    "PR/Advertising",
+    "",
+    "Eiichiro Iizuka"
+  ],
+  "177": [
+    "",
+    "",
+    "Satoru Harada"
+  ],
+  "178": [
+    "",
+    "",
+    "Satoshi Koike"
+  ],
+  "179": [
+    "",
+    "",
+    "Yu Nakamura"
+  ],
+  "180": [
+    "",
+    "",
+    "Shunsuke Kosaka"
+  ],
+  "181": [
+    "",
+    "",
+    "Hiroko Taniguchi"
+  ],
+  "182": [
+    "",
+    "",
+    "Naoya Takeuchi"
+  ],
+  "183": [
+    "Production Coordination",
+    "",
+    "Maiko Yamada"
+  ],
+  "184": [
+    "",
+    "",
+    "Takashi Iwama"
+  ],
+  "185": [
+    "",
+    "",
+    "Yoshiyasu Sasaki"
+  ],
+  "186": [
+    "Sales",
+    "",
+    "Koji Yukita"
+  ],
+  "187": [
+    "",
+    "",
+    "Daisuke Hasegawa"
+  ],
+  "188": [
+    "",
+    "",
+    "Atsushi Narui"
+  ],
+  "189": [
+    "",
+    "",
+    "Hiroaki Ogawa"
+  ],
+  "190": [
+    "Production Manager",
+    "",
+    "Maki Kimura"
+  ],
+  "191": [
+    "Executive Producer",
+    "",
+    "Mitsutoshi Sakurai"
+  ],
+  "192": [
+    "Manual Production",
+    "",
+    "Kobi Co. Ltd."
+  ],
+  "193": [
+    "",
+    "",
+    "Takashi Oda"
+  ],
+  "194": [
+    "",
+    "",
+    "Kohei Tamagawa"
+  ],
+  "195": [
+    "",
+    "Partner Companies",
+    ""
+  ],
+  "196": [
+    "",
+    "Scenario Factory Gekko",
+    ""
+  ],
+  "197": [
+    "",
+    "Mega-Alpha Inc.",
+    ""
+  ],
+  "198": [
+    "",
+    "Two-Five Ltd.",
+    ""
+  ],
+  "199": [
+    "",
+    "Mausu Promotion",
+    ""
+  ],
+  "200": [
+    "",
+    "Pole To Win Inc.",
+    ""
+  ],
+  "201": [
+    "",
+    "FMOD Ex Sound System by Firelight Technologies",
+    ""
+  ],
+  "202": [
+    "",
+    "LOGO_0",
+    ""
+  ],
+  "203": [
+    "Planning/Development",
+    "",
+    "ACQUIRE Corp."
+  ],
+  "204": [
+    "Publisher",
+    "",
+    "Spike Co. Ltd."
+  ]
+}
