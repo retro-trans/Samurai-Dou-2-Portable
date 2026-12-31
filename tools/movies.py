@@ -46,14 +46,14 @@ def movie(name):
         from trailer_ui import filters
         overlay=filters()+','
         cues.extend([(58,61.1),(70,73.1),(91,93.5),(101.75,109)])
-    key=hashlib.sha256(vtt+b+open(__file__,'rb').read()+overlay.encode()).hexdigest()[:16]
+    key=hashlib.sha256(vtt+b+(ROOT/"tools/fonts/Lato-Bold.ttf").read_bytes()+open(__file__,'rb').read()+overlay.encode()).hexdigest()[:16]
     cache=src/(name+key)
     cache.mkdir(exist_ok=True)
     path=src/(name+'.PMF')
     if not path.exists():path.write_bytes(b)
     assert path.read_bytes()==b
-    style='FontName=Arial,FontSize=20,Bold=1,Outline=1.2,Shadow=0,Alignment=6,MarginV=18'
-    cmd=['ffmpeg','-v','error','-i',str(path),'-vf',"subtitles="+sub+":force_style='"+style+"'",'-an','-fps_mode','passthrough','-pix_fmt','yuv420p','-f','rawvideo','-']
+    style='FontName=Lato,FontSize=20,Bold=1,Outline=1.2,Shadow=0,Alignment=6,MarginV=18'
+    cmd=['ffmpeg','-v','error','-i',str(path),'-vf',"subtitles="+sub+":fontsdir=tools/fonts:force_style='"+style+"'",'-an','-fps_mode','passthrough','-pix_fmt','yuv420p','-f','rawvideo','-']
     cmd[cmd.index('-vf')+1]=overlay+cmd[cmd.index('-vf')+1]
     proc=sp.Popen(cmd,cwd=ROOT,stdout=sp.PIPE,creationflags=0x08000000)
     try:

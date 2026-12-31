@@ -8,11 +8,11 @@ Run from the repository root in PowerShell with Python 3.11, NumPy, Pillow and F
 | py tools/inventory.py --write | Recreate local source records, archive manifest, PMFs and coverage.json |
 | py tools/find_text.py 1443:8537 | Inspect a row by ID or search a quoted phrase |
 | py tools/sx.py | Validate TH00 blocks and references |
-| py tools/preview.py --write | Render a native 480 by 272 choice sample using the first stock font atlas and a simplified backing |
+| py tools/preview.py --write | Render a native 480 by 272 choice sample from the built ISO and check the font atlas. See the font test below |
 | Local drafts only — py tools/strip_jp.py --write | Export the local menu draft and network strings to ui.en.json |
 | Local drafts only — py tools/opening.py --write | Export four local scene drafts with source-matched repeats and width checks |
 | py tools/build.py --write | Generate ISO and IPS32, apply patch to clean input and verify contents |
-| py tools/emu.py start work/output/Samurai2-EN-0.1.8.iso | Boot isolated headless PPSSPP with sound disabled |
+| py tools/emu.py start work/output/Samurai2-EN-0.8.0.iso | Boot isolated headless PPSSPP with sound disabled |
 | py tools/ppsspp_ctl.py status | Confirm disc and version on port 46387 |
 | py tools/ppsspp_ctl.py press start | Skip movie |
 | py tools/ppsspp_ctl.py script tools/create.txt | From the stable Press START screen, enter setup at SD2_SPEED=300 |
@@ -36,3 +36,9 @@ Task instructions contain 64 fixed bytes plus an aligned UTF-16 operand on seven
 The roll tool renders horizontal English cards with stock glyphs, reusing the existing static display mode, retaining the referenced voice and approximating the previous scroll duration. tools/movies.py reads the original PMF streams from the local ISO, encodes captioned video groups, pads the H.264 streams to the original timestamp boundaries and updates the per-frame byte counts. The output retains the original stream sizes and all audio sectors. The video cache is local and keyed by the script, subtitle track and source. For a clean rebuild after an FFmpeg or font change, use a fresh work/source folder.
 
 Use the debugger input names ltrigger and rtrigger to cycle the pause screens. D-pad rotates the camera in town. The analog input event moves the character. The initial menu defaults to Continue in this profile. Press Up to choose New Game.
+
+## Font test
+
+After building, run `py -3.11 tools/preview.py --write`. The simulator reads the ISO font texture, metrics and opening choices. It checks the rasterized slots, placement, spacing, line widths and unchanged pixels outside the target cells. The native view is `work/ui/preview.png` and the enlarged sheet is `work/ui/font-check.png`.
+
+For comparison, capture the first rice-ball choice in PPSSPP at 480 by 272 with the first option highlighted. Run `py -3.11 tools/preview.py --write --capture work/ui/oflchoice3.png` with that capture path. Each fixed text rectangle must have a grayscale correlation of at least 0.97 with the simulated ink. This tolerates shading and palette differences. The simulation simplifies the backdrop and tests only this layout.

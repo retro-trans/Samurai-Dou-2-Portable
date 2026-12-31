@@ -10,10 +10,54 @@ def atlas(b):
     mat=raw.reshape(64,-1,8,16).transpose(0,2,1,3).reshape(512,-1)
     if len(pal)==16:mat=np.stack([mat&15,mat>>4],axis=2).reshape(512,512)
     return mat.copy(),pal,off
-def font(c):
-    get=lambda i:c.read(next(e for e in c.files if e['id']==i))
-    page,pal,_=atlas(get(1346))
-    return {chr(a):pal[page[y:y+18,x:x+w],3] for a,x,y,w,z in struct.iter_unpack('<HHHBB',get(1345)[8:]) if not z}
+from PIL import ImageFont, ImageDraw
+from functools import lru_cache
+
+FACE = ROOT/'tools/fonts/Lato-Bold.ttf'
+
+def cells(c):
+    data = c.read(next(e for e in c.files if e['id']==1345))
+    return {chr(a):(x,y,w) for a,x,y,w,z in struct.iter_unpack('<HHHBB',data[8:]) if not z}
+
+def latin(k):
+    if ' ' <= k <= '~':
+        return k
+    if '！' <= k <= '～':
+        return chr(ord(k)-0xfee0)
+
+@lru_cache(None)
+def raster(char, width):
+    # Supersample at a common baseline. Only condense ink that exceeds its slot.
+    face = ImageFont.truetype(str(FACE),64)
+    canvas = Image.new('L',(112,88))
+    ImageDraw.Draw(canvas).text((16,64),char,font=face,anchor='ls',fill=255)
+    mask = Image.new('L',(width,18))
+    if char != ' ':
+        l,t,r,b = canvas.getbbox()
+        assert 8 <= t and b <= 80, (char,t,b)
+        ink = canvas.crop((l,8,r,80))
+        w = min(width-1, max(2,round(ink.width/4)))
+        mask.paste(ink.resize((w,18),Image.Resampling.LANCZOS),((width-w)//2,0))
+    return np.asarray(mask)
+
+def texture(c):
+    b = c.read(next(e for e in c.files if e['id']==1346))
+    m,p,o = atlas(b)
+    assert len(p)==16
+    # The palette includes a dark opaque entry, unsuitable for white ink.
+    diff = p.astype(float)[None,:,:]-np.arange(256)[:,None,None]
+    lut = (diff**2).sum(2).argmin(1)
+    for k,(x,y,w) in cells(c).items():
+        if latin(k):
+            m[y:y+18,x:x+w] = lut[raster(latin(k),w)]
+    packed = m[:,::2] | (m[:,1::2]<<4)
+    data = packed.reshape(64,8,16,16).transpose(0,2,1,3).tobytes()
+    return b[:o]+data+b[o+len(data):]
+
+def font(c, data=None):
+    page,pal,_=atlas(texture(c) if data is None else data)
+    return {k:pal[page[y:y+18,x:x+w],3] for k,(x,y,w) in cells(c).items()}
+
 def text(g,s):return np.hstack([g[k] for k in s])
 if __name__=='__main__':
     from build import cpk,dat

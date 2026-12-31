@@ -4,7 +4,7 @@ import cpk,hashlib,json,sys,struct
 from pathlib import Path
 src=ROOT/'work/source'
 out=ROOT/'work/output'
-stem=out/'Samurai2-EN-0.1.8'
+stem=out/'Samurai2-EN-0.8.0'
 dat=src/'S2PSP.DAT'
 def digest(x): return hashlib.sha256(x).hexdigest()
 def rows(i,b):
@@ -49,7 +49,8 @@ def edits(c):
     tabs[0],tabs[3]=tabs[3],tabs[0]
     expected[5892]=b[:2]+'\r\n\r\n'.join(tabs).encode('utf-16le')
     assert len(expected[5892])==len(b)
-    from font import title
+    from font import title,texture
+    expected[1346]=texture(c)
     from layout import Layout
     layout=Layout(c)
     expected[1427]=title(c,c.read(entries[1427]),True)

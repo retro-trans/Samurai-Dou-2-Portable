@@ -40,8 +40,8 @@ def start(iso):
     if os.environ.get("SD2_UI")=="1":
         from pathlib import Path
         from ui_literals import generate
-        if not HEADLESS or Path(iso).name!='Samurai2-EN-0.1.8.iso':
-            sys.exit("SD2_UI requires headless PPSSPP and Samurai2-EN-0.1.8.iso")
+        if not HEADLESS or Path(iso).name!='Samurai2-EN-0.8.0.iso':
+            sys.exit("SD2_UI requires headless PPSSPP and Samurai2-EN-0.8.0.iso")
         ui=Path(iso).with_name("ULJS00217.ini")
         if ui.read_text("ascii")!=generate():
             sys.exit("UI file differs from this build")

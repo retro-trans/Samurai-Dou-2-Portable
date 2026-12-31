@@ -34,7 +34,7 @@ def payloads(c):
     def put(i,j,x,y,w,h,s,size=20,red=False,vertical=False):
         b=edits.get(i,get(i))
         o,sw,m,p=list(pages(b))[j]
-        # Generate the text field from stock bitmap glyphs and a blank strip.
+        # Generate the text field from the patched glyphs and a blank strip.
         a=text(glyph,s)
         if vertical:
             a=np.vstack([np.pad(glyph[ch],((0,0),((12-glyph[ch].shape[1])//2,(13-glyph[ch].shape[1])//2))) for ch in s])

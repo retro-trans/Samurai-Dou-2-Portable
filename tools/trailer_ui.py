@@ -5,7 +5,7 @@ def filters():
     def label(a,b,x,y,w,h,txt,size=12,bg='241c22',fg='fff7e5'):
         when=f"enable='between(n,{a},{b})'"
         result.append(f'drawbox=x={x}:y={y}:w={w}:h={h}:color=0x{bg}:t=fill:{when}')
-        result.append(rf"drawtext=fontfile='C\:/Windows/Fonts/arialbd.ttf':text='{txt}':fontsize={size}:fontcolor=0x{fg}:x={x}+({w}-tw)/2:y={y}+({h}-th)/2:{when}")
+        result.append(rf"drawtext=fontfile='tools/fonts/Lato-Bold.ttf':text='{txt}':fontsize={size}:fontcolor=0x{fg}:x={x}+({w}-tw)/2:y={y}+({h}-th)/2:{when}")
     for a,b,name in [(1744,1829,'Wakashima'),(1830,1901,'Punk'),(2104,2186,'Kawaji'),(2734,2799,'Inozo')]:
         label(a,b,30,10,64,14,name,11,'412a39')
     label(1801,1802,354,92,106,32,'Heh. Lovely...',12)

@@ -4,11 +4,11 @@ from hashlib import sha256
 from io import BytesIO
 from struct import unpack
 output=ROOT/'work/output'
-target='be7d5290baa47a8efaf20d508770bf125cc98a5cd8e6ecd6bee719ce561789ad'
+target='2c1182b3f46992e1fb3a3999d57bcf309fd0ec6af5d958c2a67975a586f0ebd8'
 def verify():
     from ui_literals import generate
     assert (output/'ULJS00217.ini').read_text('ascii')==generate()
-    ips=BytesIO((output/'Samurai2-EN-0.1.8.ips32').read_bytes())
+    ips=BytesIO((output/'Samurai2-EN-0.8.0.ips32').read_bytes())
     assert ips.read(5)==b'IPS32'
     h=sha256()
     with ISO.open('rb') as f:
@@ -25,7 +25,7 @@ def verify():
             f.seek(n,1)
         h.update(f.read())
     assert not ips.read() and h.hexdigest()==target
-    with (output/'Samurai2-EN-0.1.8.iso').open('rb') as iso, ISO.open('rb') as clean:
+    with (output/'Samurai2-EN-0.8.0.iso').open('rb') as iso, ISO.open('rb') as clean:
         assert hashlib.file_digest(iso,'sha256').hexdigest()==target
         from movies import MOVIES,groups
         for name,(lba,n) in MOVIES.items():

@@ -1,23 +1,25 @@
-# Samurai Dou 2 Portable · English 0.1.8
+# Samurai Dou 2 Portable · English 0.8.0
 
-Local test build for ULJS-00217 version 1.03. The original Japanese disc and the English test image are each 567,377,920 bytes. No release was published.
+Release build for ULJS-00217 version 1.03. The original Japanese disc and the English test image are each 567,377,920 bytes. The v0.8.0 release uses the same ISO as local test build 0.1.9.
 
 ## Playtest update
 
-Use the [English UI companion](english-ui.md) with the 0.1.8 ISO for the default name, new save descriptions, Challenge labels and Versus pause. The three reported trailer clips have extra English overlays in the ISO.
+0.8.0 uses Lato Bold in the original 18-pixel cells. All 164 target slots passed the font test. The metrics, palette, remaining glyphs and decoded atlas size are unchanged. PPSSPP cold boot covered the title, character setup, opening narration and first choice. Choice widths were 262, 205 and 143 pixels against 265 available. The simulated rows correlated with the captured luminance at 0.9896, 0.9867 and 0.9871. See [font test](debug_tools.md#font-test). Earlier coverage below includes prior builds.
+
+Use the [English UI companion](english-ui.md) with the 0.8.0 ISO for the default name, new save descriptions, Challenge labels and Versus pause. The three reported trailer clips have extra English overlays in the ISO.
 
 Version 0.1.4 fixes the Versus and Sword Vault stat columns and the Item Box texture. PPSSPP v2.0.2 cold boots confirmed all three and restored an earlier story save at noon. Those tests predate the optional 0.1.5 UI file. See work/playtests/Samurai2-20261230-210459/report.md locally.
 
 ## Results
 
-Both patches independently reproduced the test ISO from the original. The build reopened all 5,977 archive entries, compared the 581 selected decoded payloads against the generated data and checked the remaining 5,396 original stored payloads byte for byte. This is structural verification. Full in-game and hardware verification remain open.
+Both patches independently reproduced the test ISO from the original. The build reopened all 5,977 archive entries, compared the 582 selected decoded payloads against the generated data and checked the remaining 5,395 original stored payloads byte for byte. This is structural verification. Full in-game and hardware verification remain open.
 
 | File | SHA-256 |
 |---|---|
 | Original | 645a3f2c0c95f4ddbcf9b95d572cc430482121a04e00f2dd54ecd583bdbeb762 |
-| English ISO | be7d5290baa47a8efaf20d508770bf125cc98a5cd8e6ecd6bee719ce561789ad |
-| IPS32 | e25c9c6049fbdb87a8a2f4a2187a51dee8addb156376e4a63018764cecd87188 |
-| xdelta | 3885e166a97279eaad0fad6433221e9c5893f503024aa559bbdb7e39cf516b9a |
+| English ISO | 2c1182b3f46992e1fb3a3999d57bcf309fd0ec6af5d958c2a67975a586f0ebd8 |
+| IPS32 | 1b57a71da534717911a8b24b0daa9b1a28c575435f0499eab0c9b8d80a562ec2 |
+| xdelta | d61dd37c658c8a53934c53259623f2368702f27d1666b6c8d49e29653b58f452 |
 
 ## Coverage
 

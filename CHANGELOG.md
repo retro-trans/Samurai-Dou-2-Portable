@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.8.0
+
+- First English release for the Japanese PSP disc ULJS-00217 v1.03. Includes dialogue, jobs, menus, equipment, credits, selected movie captions and an optional PPSSPP text file.
+- Promoted the tested 0.1.9 ISO without changing its bytes. Compared 11 scenes against 0.1.8, including the sword stats, opening choices and street encounter.
+
+## 0.1.9
+
+- Switched Latin text, generated menu graphics and English movie overlays to bundled Lato Bold (SIL OFL 1.1). Preserved character widths, controller icons and non-Latin glyphs.
+- Added an ISO font simulation and native PPSSPP comparison. Checked the title, character setup, opening narration and three opening choices. Physical PSP testing remains open.
+
 ## 0.1.8
 
 - Moved “Coming soon!” to the release-date area in the trailer. The caption had overlapped the PlayStation header in the previous preview.

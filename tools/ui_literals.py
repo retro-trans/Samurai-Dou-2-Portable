@@ -19,7 +19,7 @@ def records():
         (0x8b21844,'狂戦士','Frenzy'),(0x8b2187c,'通路%d','Path %d'),(0x8b21884,'広間%d','Rm %d')]:
         yield a,x.encode('cp932'),(y+'\0').encode()
 def generate():
-    lines=['_S ULJS-00217','_G Way of the Samurai 2 Portable','_C1 English UI 0.1.8 (1.03 only)']
+    lines=['_S ULJS-00217','_G Way of the Samurai 2 Portable','_C1 English UI 0.8.0 (1.03 only)']
     rows=list(records())
     for a,x,y in rows:
         assert a%2==0
